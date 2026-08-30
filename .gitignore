@@ -1,0 +1,11 @@
+# Secrets - never commit real credentials
+.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated reports - these are build output, not source
+allure-results/
+allure-report/
