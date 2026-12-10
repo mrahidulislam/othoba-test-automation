@@ -116,13 +116,3 @@ def test_something(driver, base_url):
 
 3. Run `pytest` from the project root - your test runs alongside the other
    two members' automatically.
-
-## Notes
-
-- No `drivers/` folder: Selenium 4's built-in manager resolves the right
-  chromedriver automatically. Add an empty one back if your teacher expects
-  to see it in the folder listing - it just won't hold anything.
-- Chrome is the target browser for all three scripts, for consistency.
-- Never put real credentials directly in a `.py` file - use `.env`
-  (see Setup above). This matters even for a class project: these zips get
-  shared between teammates and often end up on GitHub for a portfolio.
