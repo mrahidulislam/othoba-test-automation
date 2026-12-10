@@ -113,6 +113,3 @@ def test_something(driver, base_url):
     page.do_something()
     assert ...
 ```
-
-3. Run `pytest` from the project root - your test runs alongside the other
-   two members' automatically.
